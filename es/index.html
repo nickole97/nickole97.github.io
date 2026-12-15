@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EF99E1Q92"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5EF99E1Q92');
+</script>
+ 
+    <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script type='text/javascript' src='https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js'></script>
+
+    
+    <title>Nickole Andrea Villabona | Ecóloga microbiana</title>
+    <link rel="alternate" hreflang="en" href="https://nickole97.github.io/">
+    <link rel="alternate" hreflang="es" href="https://nickole97.github.io/es/">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2C5F2D;
+            --secondary: #F4A259;
+            --accent: #97BC62;
+            --text-dark: #1a1a1a;
+            --text-medium: #4a4a4a;
+            --text-light: #6a6a6a;
+            --background: #FEFEFE;
+            --background-alt: #F9F6F1;
+            --border: #E8DCC4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            color: var(--text-dark);
+            background: var(--background);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Header/Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--primary);
+            z-index: 1000;
+            padding: 1.5rem 0;
+            animation: slideDown 0.6s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        .mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    z-index: 1001;
+}
+
+.mobile-menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 3px 0;
+    transition: 0.3s;
+    border-radius: 3px;
+}
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: white;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+    nav a {
+    color: white;  /* Links blancos */
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 400;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--secondary);  /* Línea naranja */
+    transition: width 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--secondary);  /* Hover naranja */
+}
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--background-alt) 0%, var(--background) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(151, 188, 98, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            33% { transform: translate(30px, -30px) rotate(5deg); }
+            66% { transform: translate(-20px, 20px) rotate(-5deg); }
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            animation: fadeInUp 0.8s ease-out 0.2s both;
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.3rem;
+            color: var(--secondary);
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease-out 0.4s both;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--text-medium);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            animation: fadeInUp 0.8s ease-out 0.6s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+.cv-button {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border: 2px solid var(--primary);
+    border-radius: 30px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.cv-button:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            animation: fadeInUp 0.8s ease-out 0.8s both;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            padding: 0.8rem 1.5rem;
+            border: 1.5px solid var(--border);
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            background: white;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .social-links a i {
+            font-size: 2.3rem;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            position: relative;
+            animation: fadeIn 1s ease-out 0.4s both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .image-placeholder {
+            width: 100%;
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--primary) 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.1rem;
+            text-align: center;
+            padding: 2rem;
+            box-shadow: 0 20px 60px rgba(44, 95, 45, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .image-placeholder::before {
+            content: '🐝';
+            position: absolute;
+            font-size: 8rem;
+            opacity: 0.1;
+            animation: rotate 30s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Section Styles */
+        section {
+            padding: 3.5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--secondary);
+        }
+
+        /* About Section */
+        #about {
+            background: var(--background-alt);
+            margin: 0;
+            max-width: 100%;
+            padding: 3.5rem 0;
+        }
+
+        .about-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.about-text {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: var(--text-medium);
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+}
+
+.about-image {
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+        
+/* Responsive */
+/* Responsive - MÓVIL */
+@media (max-width: 968px) {
+    /* Esconder logo en móvil */
+    .logo {
+        display: none;
+    }
+    
+    /* Mostrar botón hamburguesa */
+    .mobile-menu-toggle {
+        display: flex;
+    }
+    
+    /* Menú en móvil */
+    nav ul {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 70%;
+        max-width: 300px;
+        background: var(--primary);
+        flex-direction: column;
+        padding: 5rem 2rem 2rem;
+        gap: 2rem;
+        transition: right 0.3s ease;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    }
+    
+    nav ul.active {
+        right: 0;
+    }
+    
+    nav ul li a {
+        color: white;
+        font-size: 1.2rem;
+    }
+    
+    nav ul li a::after {
+        background: var(--secondary);
+    }
+    
+    /* Ajustes hero */
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    /* About */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    /* Research - ARREGLO PARA MÓVIL */
+    .research-project {
+        grid-template-columns: 1fr !important;
+        gap: 2rem;
+        margin-bottom: 4rem;
+    }
+
+    .research-project.reverse {
+        direction: ltr !important;
+    }
+    
+    .research-text h3 {
+        font-size: 1.5rem;
+    }
+    
+    .research-text p {
+        font-size: 1rem;
+    }
+    
+    .research-image {
+        max-width: 100%;
+    }
+
+    /* General */
+    section h2 {
+        font-size: 2.2rem;
+    }
+    
+    /* Gallery */
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+/* Research Section */
+#research {
+    padding: 3.5rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.research-project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-bottom: 6rem;
+}
+
+.research-project:last-child {
+    margin-bottom: 0;
+}
+
+.research-project.reverse {
+    direction: rtl;
+}
+
+.research-project.reverse > * {
+    direction: ltr;
+}
+
+.research-image {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.research-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.research-text h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--primary);
+    line-height: 1.4;
+    margin-bottom: 1.5rem;
+}
+
+.research-text p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--text-medium);
+    margin-bottom: 1rem;
+}
+
+.research-text .publication-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--secondary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.research-text .publication-link:hover {
+    color: var(--primary);
+}
+
+        /* Publications Section */
+        .publication {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--accent);
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .publication:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        }
+
+        .publication h3 {
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-bottom: 0.7rem;
+            line-height: 1.5;
+        }
+
+        .publication .authors {
+            color: var(--text-medium);
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .publication .journal {
+            color: var(--text-light);
+            font-style: italic;
+            font-size: 0.9rem;
+        }
+
+        .publication a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .publication a:hover {
+            color: var(--primary);
+        }
+
+        .preprint-badge {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        /* CV Section */
+        #cv {
+            background: var(--background-alt);
+            margin: 0;
+            max-width: 100%;
+            padding: 3.5rem 0;
+        }
+
+        .cv-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .cv-button {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(44, 95, 45, 0.2);
+        }
+
+        .cv-button:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(44, 95, 45, 0.3);
+        }
+
+/* Contact Section */
+#contact {
+    background: var(--primary);
+    margin: 0;
+    max-width: 100%;
+    padding: 3.5rem 0;
+}
+
+.contact-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+#contact h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+#contact h2::after {
+    background: var(--secondary);
+}
+
+#contact p {
+    font-size: 1.1rem;
+    color: white;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.contact-icons {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.contact-icons a {
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 2rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        text-decoration: none;
+    position: relative;
+}
+  .contact-icons a::after {
+    display: none;  /* AGREGAR ESTE BLOQUE COMPLETO */
+}
+
+.contact-icons a:hover {
+    background: var(--secondary);
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(244, 162, 89, 0.4);
+}
+
+.copyright {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+        /* Gallery Section */
+        .gallery-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .gallery-tab {
+            padding: 0.8rem 2rem;
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            color: var(--text-medium);
+        }
+
+        .gallery-tab:hover {
+            border-color: var(--accent);
+            color: var(--primary);
+        }
+
+        .gallery-tab.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            aspect-ratio: 4/3;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--background-alt) 0%, var(--border) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-medium);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .gallery-placeholder i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .gallery-placeholder p {
+            font-size: 0.9rem;
+        }
+
+        .gallery-item .caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%);
+            color: white;
+            padding: 2rem 1.5rem 1rem;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .caption {
+            transform: translateY(0);
+        }
+
+        .gallery-category {
+            display: none;
+        }
+
+        .gallery-category.active {
+            display: grid;
+        }
+
+        @media (max-width: 640px) {
+            nav ul {
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-text .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .social-links {
+                flex-wrap: wrap;
+            }
+
+            section {
+                padding: 3rem 1.5rem;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .lang-switch { display:inline-flex; align-items:center; gap:.45rem; border:1.5px solid var(--accent); border-radius:999px; padding:.25rem .8rem; font-size:.9rem; }
+        .lang-switch .flag { border-radius:2px; box-shadow:0 0 0 1px rgba(0,0,0,.12); }
+        .lang-switch:hover { background: var(--accent); color:#fff; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Nickole Villabona</div>
+            
+      <!-- AGREGAR: Botón hamburguesa -->
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#research">Investigación</a></li>
+                <li><a href="#publications">Publicaciones</a></li>
+                <li><a href="#gallery">Galería</a></li>
+                <li><a href="#contact">Contacto</a></li>
+                <li><a class="lang-switch" href="../" hreflang="en" lang="en" title="View in English"><i class="fa-solid fa-globe"></i>English</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Nickole Andrea Villabona</h1>
+                <div class="subtitle">Candidata a PhD en Ecología y Biología Evolutiva | <a href="https://faculty.sites.uci.edu/hammerlab/" target="_blank" style="color: var(--secondary); text-decoration: none;">Hammer lab</a> | <a href="https://ecoevo.bio.uci.edu/" target="_blank" style="color: var(--secondary); text-decoration: none;">University of California, Irvine</a></div>
+                <p>¡Hola! Te doy la bienvenida a mi página. Un poco sobre mí: soy bióloga y microbióloga con énfasis en ecología microbiana. Mi interés principal está en entender cómo evolucionan las relaciones entre huésped y simbionte a través del tiempo, teniendo en cuenta la ecología y la historia evolutiva del huésped. En mi investigación doctoral he explorado cómo cambian las dinámicas de los simbiontes según rasgos ecológicos del huésped, como el tamaño de su colonia, y durante eventos de diversificación a gran escala, como la colonización de Sur América por los abejorros, y cómo las bacterias han evolucionado junto con ellos.</p>
+                
+                <a href="../Nickole_Villabona_CV.pdf" class="cv-button" target="_blank">Ver mi CV (en inglés) →</a>
+
+                <div class="social-links">
+                    <a href="https://scholar.google.com/citations?user=odpyW8YAAAAJ&hl=es" target="_blank">
+                        <i class="fa-brands fa-google-scholar"></i>
+                    </a>
+                    <a href="https://orcid.org/0000-0001-5269-2270" target="_blank">
+                        <i class="fa-brands fa-orcid"></i>
+                    </a>
+                    <a href="https://www.researchgate.net/profile/Nickole-Villabona-2" target="_blank">
+                        <i class="fa-brands fa-researchgate"></i>
+                    </a>
+                    <a href="https://github.com/nickole97" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+           </div>
+            <div class="hero-image">
+                <img src="../profile.jpeg" alt="Nickole Villabona" style="width: 100%; border-radius: 20px; box-shadow: 0 20px 60px rgba(44, 95, 45, 0.15);">
+            </div>
+        </div>
+    </section>
+    
+<section id="about">
+    <div class="about-content">
+        <h2>Sobre mí</h2>
+        <div class="about-grid">
+            
+            <div class="about-image">
+                <img src="../images/about-me.jpg" alt="Nickole Villabona">
+            </div>
+           
+            <div class="about-text">
+                <p>Soy candidata a doctorado en la University of California, Irvine, y trabajo en el Hammer Lab. Soy de Bogotá, Colombia, y hice mi pregrado en la Universidad de los Andes, donde desarrollé mi pasión por la ecología microbiana y la biología tropical.</p>
+                
+                <p>Mi investigación combina biología de campo, técnicas moleculares y enfoques computacionales para abordar preguntas en la intersección de la microbiología, la evolución y la ecología. Me interesa en particular cómo la estructura social y los gradientes ambientales moldean la dinámica evolutiva de las simbiosis huésped-microbio en abejas neotropicales.</p>
+                
+                <p>Más allá de la investigación, me apasiona la comunicación de la ciencia y crear espacios para compartir conocimiento. He organizado talleres y grupos de discusión para que la ecología microbiana sea accesible a públicos diversos.</p>
+            </div> 
+            
+        </div>
+    </div>
+</section>
+
+   <section id="research">
+    <h2>Investigación actual</h2>
+
+    <!-- Project 1: Virome City - Imagen izquierda, texto derecha -->
+    <div class="research-project">
+        <div class="research-image">
+            <img src="../images/fivi_bogota.svg" alt="Fivi, el bacteriófago guía de Virome City, en Bogotá">
+            <p style="font-size: 0.82rem; color: var(--text-light); margin-top: 0.6rem; line-height: 1.5; padding: 0 0.2rem;">
+                Fivi, un bacteriófago, guía a los lectores en su primer viroma humano. Aquí está en Bogotá.
+            </p>
+        </div>
+        <div class="research-text">
+            <h3>¿Cómo se diseña un estudio del viroma humano sin perderse?</h3>
+            <p>Los viromas humanos son pequeños, ruidosos y dependen de la muestra, y las decisiones tempranas determinan en silencio lo que podrás ver al final: qué muestra, qué enriquecimiento, ADN o ARN, qué pipeline. <strong>Virome City</strong> es una guía ilustrada e interactiva que hace legibles esas decisiones, para un público mixto de estudiantes e investigadores con experiencia.</p>
+            <p>La construí en el Handley Lab (Washington University in St. Louis) en torno a cuatro preguntas, <em>qué</em>, <em>por qué</em>, <em>dónde</em> y <em>cómo hacerlo</em>, y fundamenté sus recomendaciones de pipeline en una revisión sistemática de estudios de referencia sobre fagos y virus eucariotas. Los tutoriales prácticos siguen principios de aprendizaje activo: el agente ejecuta el pipeline para que quien aprende dedique su tiempo a las decisiones analíticas. Un asistente, <em>Fivi's Kitchen</em>, convierte toda la guía en un plan de métodos para tu propia muestra, objetivo y nivel de experiencia.</p>
+            <a href="https://nickole97.github.io/ViromeCity/" class="publication-link" target="_blank">🦠 Leer Virome City (en inglés) →</a>
+            <a href="https://nickole97.github.io/ViromeCity/kitchen/" class="publication-link" target="_blank" style="margin-left: 1.5rem;">🍳 Abrir Fivi's Kitchen (en inglés) →</a>
+        </div>
+    </div>
+
+    <!-- Project 2: Stingless Bees - Imagen derecha, texto izquierda -->
+    <div class="research-project reverse">
+        <div class="research-image">
+    <img src="../images/stinglessbees.png" alt="Tamaño de colonia y simbiontes en abejas sin aguijón">
+    <p style="font-size: 0.82rem; color: var(--text-light); margin-top: 0.6rem; line-height: 1.5; padding: 0 0.2rem;">
+        Tasas de transición evolutiva entre la presencia y ausencia de 
+        <span style="color: #c0392b; font-weight: 500;"><em>Snodgrassella</em></span> (rojo) y 
+        <span style="color: #2980b9; font-weight: 500;"><em>Gilliamella</em></span> (azul) a lo largo de la diversificación de las abejas sin aguijón. Fotos de nidos de abejas sin aguijón por 
+        <a href="https://www.instagram.com/abejasmiel1/" target="_blank" 
+           style="color: var(--secondary); text-decoration: none; font-weight: 500;">Jorge Gutiérrez</a>.
+    </p>
+        </div>
+        <div class="research-text">
+            <h3>Entre las abejas sociales, ¿el tamaño de la colonia determina qué simbiontes persisten a lo largo del tiempo evolutivo?</h3>
+            <p>Trabajando con abejas sin aguijón (Meliponini), usé métodos filogenéticos comparativos para probar si la estructura social, específicamente el tamaño de la colonia, predice el mantenimiento o la pérdida a largo plazo de bacterias intestinales especializadas.</p>
+            <p>Encontré que las colonias más grandes tienen una probabilidad significativamente mayor de conservar simbiontes centrales como Snodgrassella y Gilliamella, lo que revela cómo la organización social puede mediar la estabilidad de los simbiontes a lo largo de millones de años de diversificación de sus huéspedes.</p>
+            <a href="https://doi.org/10.64898/2026.01.16.699994" class="publication-link" target="_blank">📄 En prensa en Proceedings of the Royal Society B →</a>
+        </div>
+    </div>
+
+    <!-- Project 3: Bumblebees - Imagen izquierda, texto derecha -->
+    <div class="research-project">
+        <div class="research-image">
+    <img src="../images/bumblebess.png" alt="Transiciones climáticas en abejorros">
+    <p style="font-size: 0.82rem; color: var(--text-light); margin-top: 0.6rem; line-height: 1.5; padding: 0 0.2rem;">
+        Un dendrograma que muestra qué tan similares (¡o no!) son los microbiomas intestinales entre especies de abejorros neotropicales (●) y templadas (▲). Las ramas sombreadas agrupan especies del mismo subgénero, o abejas con microbiomas alterados, como el grupo externo <em>Thygater</em> sp.
+    </p>
+        </div>
+        <div class="research-text">
+            <h3>¿Cómo evolucionan los microbiomas intestinales cuando sus huéspedes colonizan nuevos ambientes?</h3>
+            <p>Los abejorros (<em>Bombus</em>) se dispersaron de forma independiente desde zonas templadas hacia montañas tropicales en múltiples ocasiones, perdiendo la diapausa invernal y encontrando nuevos regímenes térmicos y recursos florales. En 2023 publicamos un trabajo inicial que mostró que la composición del microbioma intestinal se mantuvo sorprendentemente conservada a través de estas transiciones climáticas.</p>
+            <p>Ahora, usando metagenómica shotgun en muestras recién colectadas en Colombia y Estados Unidos, investigo si estas transiciones generaron cambios convergentes a escalas más finas, específicamente en la diversidad de cepas microbianas y en los repertorios de genes funcionales. Este trabajo pone a prueba si los microbiomas facilitan o limitan la adaptación del huésped a nuevos climas.</p>
+            <a href="https://doi.org/10.1128/msphere.00139-23" class="publication-link" target="_blank">📄 Primeros resultados en mSphere (2023) →</a>
+        </div>
+    </div>
+</section>
+    
+<section id="publications">
+    <h2>Publicaciones</h2>
+    
+    <h3 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--accent); margin-bottom: 2rem;">Revisadas por pares</h3>
+
+    <div class="publication">
+        <div>
+            <span class="preprint-badge">EN PRENSA</span>
+            <h3>Gain and loss of gut symbionts during stingless bee diversification is linked to host group size</h3>
+            <p class="authors"><strong>Villabona Buitrago, N. A.</strong>, Vazquez, A., Schlauch, J., Rasmussen, C., Joyce, R., Martinez, C. M., & Hammer, T. J.</p>
+            <p class="journal">Proceedings of the Royal Society B (en prensa). Preprint: <a href="https://doi.org/10.64898/2026.01.16.699994" target="_blank">doi: 10.64898/2026.01.16.699994</a></p>
+        </div>
+
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <div class="__dimensions_badge_embed__"
+                 data-doi="10.64898/2026.01.16.699994"
+                 data-style="small_circle">
+            </div>
+
+            <div data-badge-type="donut"
+                 data-doi="10.64898/2026.01.16.699994"
+                 data-condensed="true"
+                 class="altmetric-embed">
+            </div>
+        </div>
+    </div>
+
+    <div class="publication">
+        <div>
+            <h3>Conserved, yet disruption-prone, gut microbiomes in neotropical bumblebees</h3>
+            <p class="authors"><strong>Villabona, N.</strong>, Moran, N., Hammer, T., & Reyes, A.</p>
+            <p class="journal">mSphere (2023), e0013923. <a href="https://doi.org/10.1128/msphere.00139-23" target="_blank">doi: 10.1128/msphere.00139-23</a></p>
+        </div>
+        
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <div class="__dimensions_badge_embed__" 
+                 data-doi="10.1128/msphere.00139-23" 
+                 data-style="small_circle">
+            </div>
+            
+            <div data-badge-type="donut" 
+                 data-doi="10.1128/msphere.00139-23" 
+                 data-condensed="true" 
+                 class="altmetric-embed">
+            </div>
+        </div>
+    </div>
+    
+    <div class="publication">
+        <div>
+            <h3>The Andean Cock-of-the-rock (Rupicola peruvianus) is a frugivorous bird predator</h3>
+            <p class="authors">Mahecha, L., <strong>Villabona, N.</strong>, Sierra, L., Ocampo, D., & Laverde-R, O.</p>
+            <p class="journal">The Wilson Journal of Ornithology (2018), 130(2), 558-560. <a href="https://doi.org/10.1676/17-005.1" target="_blank">doi: 10.1676/17-005.1</a></p>
+        </div>
+        
+        <div style="display: flex; gap: 1rem; align-items: center;">
+            <div class="__dimensions_badge_embed__" 
+                 data-doi="10.1676/17-005.1" 
+                 data-style="small_circle">
+            </div>
+            
+            <div data-badge-type="donut" 
+                 data-doi="10.1676/17-005.1" 
+                 data-condensed="true" 
+                 class="altmetric-embed">
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="gallery">
+        <h2>Galería</h2>
+        <p style="font-size: 1.1rem; color: var(--text-medium); margin-bottom: 2rem;">
+            Un recorrido visual por mi trabajo de campo, mi investigación y mis actividades de comunicación de la ciencia.
+        </p>
+        
+        <div class="gallery-tabs">
+            <div class="gallery-tab active" onclick="showGallery('bees')">🐝 Abejas y trabajo de campo</div>
+            <div class="gallery-tab" onclick="showGallery('outreach')">📢 Divulgación y docencia</div>
+        </div>
+
+<!-- Bees & Fieldwork -->
+<div class="gallery-category active" id="bees">
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="../images/rubi.PNG" alt="<em>Bombus</em> rubicundus queen">
+            <div class="caption">
+                <p>Reina de Bombus rubicundus en Matredonda, Colombia</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="../images/b_hortulanus.jpg" alt="<em>Bombus</em> hortulanus">
+            <div class="caption">
+                <p><em>Bombus</em> hortulanus forrajeando</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="../images/paramo_2.jpg" alt="Páramo ecosystem">
+            <div class="caption">
+                <p>Ecosistema de páramo, hogar de la mayor diversidad de abejorros de Colombia</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="../images/sumapaz_paramo.jpg" alt="Sumapaz páramo">
+            <div class="caption">
+                <p>Paisaje del páramo de Sumapaz</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="../images/hortulanus_male.jpg" alt="<em>Bombus</em> hortulanus male">
+            <div class="caption">
+                <p>Macho de Bombus hortulanus en un páramo colombiano</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="../images/fieldwork_paramo.jpg" alt="Fieldwork in Colombian páramo">
+            <div class="caption">
+                <p>Colecta de abejorros en páramos colombianos, 2023</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Outreach & Teaching -->
+<div class="gallery-category" id="outreach">
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="../images/stinglessbee_colony.jpg" alt="Stingless bee colony">
+            <div class="caption">
+                <p>Aprendiendo técnicas de meliponicultura en el XII Congreso Mesoamericano de Abejas Nativas, Ciudad Guzmán, México 2023</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="../images/guadalajara_conference.jpg" alt="XII Congreso Mesoamericano de Abejas Nativas">
+            <div class="caption">
+                <p>Presentando en el XII Congreso Mesoamericano de Abejas Nativas, Ciudad Guzmán, México 2023</p>
+            </div>
+        </div>
+        
+        <div class="gallery-item">
+            <img src="../images/ISME_poster.jpg" alt="ISME19 poster presentation">
+            <div class="caption">
+                <p>Presentación de póster en el Simposio Internacional ISME19, Ciudad del Cabo, Sudáfrica 2024</p>
+            </div>
+        </div>
+        
+<div class="gallery-item">
+    <img src="../images/ISME_PRIZE.JPG" alt="ISME Early Career Researcher Poster Award">
+    <div class="caption">
+        <p>Recibiendo el ISME Early Career Researcher Poster Award en ISME19, Ciudad del Cabo, Sudáfrica 2024</p>
+    </div>
+</div>
+
+<div class="gallery-item">
+    <img src="../images/clubes_1.jpg" alt="Clubes de Ciencia - Sciente Lab and Ministry of National Education">
+    <div class="caption">
+        <p>Instructora en Clubes de Ciencia Colombia: actividades STEM para estudiantes de bachillerato de comunidades rurales, Tuchín, Colombia 2025</p>
+    </div>
+</div>
+
+<div class="gallery-item">
+    <img src="../images/Clubes_2.jpg" alt="Clubes de Ciencia - Cultura Viva, graduation">
+    <div class="caption">
+        <p>Equipo "Cultura viva": actividades STEM para estudiantes de bachillerato de comunidades rurales, Tuchín, Colombia 2025</p>
+    </div>
+</div>
+
+    </div>
+</div>
+    </section>
+
+<section id="contact">
+    <div class="contact-content">
+        <h2>Contacto</h2>
+        
+        <p>Me interesan las colaboraciones y las conversaciones sobre ecología microbiana y biología de abejas. ¡Escríbeme!</p>
+        
+        <div class="contact-icons">
+            <a href="mailto:nvillabo@uci.edu" title="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://www.instagram.com/nickole97/?hl=en" target="_blank" title="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </div>
+        
+        <div class="copyright">
+            © 2026 Nickole Andrea Villabona. Todos los derechos reservados.
+        </div>
+    </div>
+</section>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        function showGallery(category) {
+            // Hide all categories
+            const categories = document.querySelectorAll('.gallery-category');
+            categories.forEach(cat => cat.classList.remove('active'));
+            
+            // Remove active from all tabs
+            const tabs = document.querySelectorAll('.gallery-tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            // Show selected category
+            const selectedCategory = document.getElementById(category);
+            if (selectedCategory) {
+                selectedCategory.classList.add('active');
+            }
+            
+            // Add active to clicked tab
+            event.target.classList.add('active');
+        }
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+     </script>
+        
+    <script>
+        // Mostrar galerías
+        function showGallery(category) {
+            const categories = document.querySelectorAll('.gallery-category');
+            categories.forEach(cat => cat.classList.remove('active'));
+            
+            const tabs = document.querySelectorAll('.gallery-tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            const selectedCategory = document.getElementById(category);
+            if (selectedCategory) {
+                selectedCategory.classList.add('active');
+            }
+            
+            event.target.classList.add('active');
+        }
+
+        // Menú hamburguesa
+        const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        mobileMenuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Cerrar menú al hacer click en un link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+        
+        // Smooth scroll
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
